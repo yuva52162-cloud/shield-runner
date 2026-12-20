@@ -1,0 +1,13 @@
+# Testing Checklist
+- [ ] Welcome screen and instruction screen navigation
+- [ ] WASD and arrow movement
+- [ ] Pointer aim and shield direction
+- [ ] Space and mobile shield hold
+- [ ] Energy drains while active and recharges while idle
+- [ ] Hazard block increments score and blocked counter
+- [ ] Direct collision ends run
+- [ ] Timer completes each level
+- [ ] Level 1 advances to Level 2
+- [ ] Pause and resume
+- [ ] Main menu and replay
+- [ ] Narrow mobile viewport and touch controls
