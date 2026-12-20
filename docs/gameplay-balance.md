@@ -1,0 +1,2 @@
+# Gameplay Balance
+Level 1 is the learning phase: 45 seconds, one hazard spawned per interval. Level 2 is the pressure phase: 55 seconds, faster hazards and paired spawns. Barrier energy drains while held and recovers when released. Blocking grants score.
