@@ -1,0 +1,2 @@
+# Defence Logic
+A barrier is active only while the defence input is held and energy remains. It covers a forward arc in the direction the player is facing. Hazards entering that arc and range are blocked; hazards that touch the player directly cause a failed run. Energy gradually recharges while the barrier is idle.
