@@ -1,0 +1,2 @@
+# Known Limitations
+This is a compact 12-hour-scope prototype. It uses geometric Canvas sprites rather than an external sprite sheet. Visual depth comes from lighting, gradients and glow; it is not a 3D engine. Hazard patterns are procedural within each level's difficulty settings.
