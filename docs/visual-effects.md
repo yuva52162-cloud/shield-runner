@@ -1,0 +1,2 @@
+# Visual Effects
+The game combines a layered arena gradient, subtle grid, radial player glow, shield arc bloom, rotating hazard shapes and short-lived impact particles. These are Canvas 2D effects designed to suggest depth while keeping rendering lightweight.
