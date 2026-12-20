@@ -1,0 +1,2 @@
+# Mobile Testing
+Check portrait and landscape layouts. Confirm the directional pad remains visible, shield button can be held, and the arena scales without horizontal page scrolling. Pointer events support touch and mouse input.
